@@ -1,0 +1,8 @@
+sign_language/venv/
+.vscode/
+__pycache__/
+*.pyc
+*.keras
+*.h5
+*.pkl
+*.joblib

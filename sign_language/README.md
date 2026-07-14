@@ -92,4 +92,4 @@ Letters combined into Words on screen
 - [x] Evaluation Plots (`outputs/`)
 
 ---
-*ElevateLabs Internship Program | Summer 2025*
+*ElevateLabs Internship Program | Summer 2026*
